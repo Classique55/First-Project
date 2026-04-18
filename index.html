@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinity Tasks</title>
+    <meta name="description" content="A beautiful and intuitive task manager.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-background">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <h1>Infinity Tasks</h1>
+            <p class="subtitle">Focus on what matters</p>
+        </header>
+
+        <section class="input-section">
+            <form id="todo-form">
+                <div class="input-wrapper">
+                    <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off" required>
+                    <button type="submit" id="add-btn" aria-label="Add Task">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="stats-section">
+            <div class="stat-item">
+                <span id="total-tasks">0</span> Tasks
+            </div>
+            <div class="stat-item">
+                <span id="completed-tasks">0</span> Completed
+            </div>
+            <button id="clear-completed" class="action-btn">Clear Completed</button>
+        </section>
+
+        <section class="list-section">
+            <ul id="todo-list" class="todo-list">
+                <!-- Tasks will be injected here via JavaScript -->
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
